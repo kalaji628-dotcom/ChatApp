@@ -1,0 +1,8 @@
+{
+  "name": "ChatApp",
+  "description": "تطبيق شبيه الواتساب باللون البنفسجي الفاخر مع مساعد ذكي مدمج للتحدث والدردشة الفورية بدعم من ذكاء جيميناي الاصطناعي",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
